@@ -1,0 +1,9 @@
+{
+  "name": "dsh-specs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:check": "node scripts/校验文档.mjs"
+  }
+}

@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/参考/子系统/索引.md
+索引.md: 6d6152f4058bb159b9edc874d7e46a51761b9a80
+索引.zh.md: c385117bf1ff86860cfbf2df4dc70fee812284f9

@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/架构/代码库地图.md
+代码库地图.md: 09b580e1cb5b3bbb6a6d8b341bef5f626c8d2a32
+代码库地图.zh.md: 05d8d3643c1ea0280bbd948be24c83151410f668

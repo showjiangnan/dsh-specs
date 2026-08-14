@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/质量/复盘/二-表达式对象导致文件工具永久禁用.md
+二-表达式对象导致文件工具永久禁用.md: d05612ff2d490c2f872a6be4179b5084f52aba9a
+二-表达式对象导致文件工具永久禁用.zh.md: fe7e8a23fc3aceefd6885cc5b3d4a8b2a579750f

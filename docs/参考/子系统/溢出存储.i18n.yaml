@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/参考/子系统/溢出存储.md
+溢出存储.md: 5a615db6719b8ea6a22e5bfd2eca2a9d10f93237
+溢出存储.zh.md: eaa34abe470cc87cc59d71fefed3000a77381384

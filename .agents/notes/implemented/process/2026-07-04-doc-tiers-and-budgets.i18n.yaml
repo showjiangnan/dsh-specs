@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair .agents/notes/implemented/process/2026-07-04-doc-tiers-and-budgets.md
+2026-07-04-doc-tiers-and-budgets.md: a5f6bca9fa48c54ddde3a72cd678b871000e4b40
+2026-07-04-doc-tiers-and-budgets.zh.md: e04d39afc17980d0a9d85c25d1454810ecc5dfb1

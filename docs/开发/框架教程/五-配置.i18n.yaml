@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/开发/框架教程/五-配置.md
+五-配置.md: 514d06a993c7dc9b7f3b4ab728495c4ebd56c61e
+五-配置.zh.md: 306476bf15ba744ce98cd30d3ed257921af2a776

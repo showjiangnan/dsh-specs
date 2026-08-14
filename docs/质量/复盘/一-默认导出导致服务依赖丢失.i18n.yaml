@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/质量/复盘/一-默认导出导致服务依赖丢失.md
+一-默认导出导致服务依赖丢失.md: 73ed53ebfb3d9682bd02cb31d5a59109f48341e2
+一-默认导出导致服务依赖丢失.zh.md: d3c09ecfae652f6d639aa486a6e27e2b2e15b72c

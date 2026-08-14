@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/参考/子系统/类型图与远程接口.md
+类型图与远程接口.md: b4f83eac2cf2aab117a85730446b14d52a857434
+类型图与远程接口.zh.md: 9a00b618405e1baf02450bc9cf4d2c8b40df6dd3

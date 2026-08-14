@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/参考/子系统/规划模式.md
+规划模式.md: d84a05886c304ea1a47880a124e21da654d66247
+规划模式.zh.md: 2691ce0ef9724991c2c06216656c55823f0ac262

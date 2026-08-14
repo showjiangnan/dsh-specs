@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/开发/入门/插件生命周期.md
+插件生命周期.md: 2dd63b49319379415bb46345b668988160159478
+插件生命周期.zh.md: f33ba6749e12ede9f44dc8c9ca714e125d414d82

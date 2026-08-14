@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/架构/能力边界.md
+能力边界.md: 379027d3d29e0251c0b26912cf028cd3679ccaed
+能力边界.zh.md: 9b9160955ebaf5125fa67fd4b1a7d576cf8bc480

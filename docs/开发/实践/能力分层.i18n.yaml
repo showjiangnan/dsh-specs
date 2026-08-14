@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/开发/实践/能力分层.md
+能力分层.md: 53125e2e02c86b0054d8132af2d27143775c6ff8
+能力分层.zh.md: c12a85601c3a6c03b1dfa24a97b283dc9fc85b0b

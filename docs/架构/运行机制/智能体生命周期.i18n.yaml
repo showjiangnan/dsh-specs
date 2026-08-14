@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/架构/运行机制/智能体生命周期.md
+智能体生命周期.md: d22a8de88be492fe1f31ecfeb6888f4cacef1dd6
+智能体生命周期.zh.md: 25e5d33acf27558eb9253febc5edf58642f6833a

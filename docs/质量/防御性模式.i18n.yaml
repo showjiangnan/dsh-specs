@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/质量/防御性模式.md
+防御性模式.md: 83f6becae613c5e9da29e5c28b7500a27697fed3
+防御性模式.zh.md: 089f08fac171b6fd4caa4090d2aaa7e3c551ce0e

@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/参考/子系统/模型流式处理.md
+模型流式处理.md: 32d9d6eae60c2aa00a79ffa4fe552b2f9b661447
+模型流式处理.zh.md: 687f1ac06750089ec52f60d3b7eac55324d9f267

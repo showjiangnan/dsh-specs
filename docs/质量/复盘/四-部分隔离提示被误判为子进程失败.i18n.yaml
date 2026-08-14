@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/质量/复盘/四-部分隔离提示被误判为子进程失败.md
+四-部分隔离提示被误判为子进程失败.md: 150a030abcdb5fe26ef01d43d11161ec8ade23d0
+四-部分隔离提示被误判为子进程失败.zh.md: a7a29cffd882b3d2659ffae40d01b0d41ee334cf

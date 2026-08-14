@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/使用指南/网页快速开始.md
+网页快速开始.md: f9e62a76d07e5d707b5c91bbd124f42c945cd134
+网页快速开始.zh.md: 287f514d0e9a7b3025786ae42bb683b591aefd94

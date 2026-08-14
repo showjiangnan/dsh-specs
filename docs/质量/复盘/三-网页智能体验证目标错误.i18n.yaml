@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/质量/复盘/三-网页智能体验证目标错误.md
+三-网页智能体验证目标错误.md: c74eae99bdffb3cfc3320e499e23b525e5da1366
+三-网页智能体验证目标错误.zh.md: 0d6322c352b62517a52bfb02871446346b9f9928

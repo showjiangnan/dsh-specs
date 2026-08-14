@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair .agents/notes/implemented/process/2026-08-14-chinese-document-information-architecture.md
+2026-08-14-chinese-document-information-architecture.md: fcac6177c310a6a112c887448be12ce56449524b
+2026-08-14-chinese-document-information-architecture.zh.md: b4fffd6331b695a534902df78565521d01024077

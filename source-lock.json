@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/deepseek-ai/deepseek-harness",
+  "upstreamCommit": "47f943859bef60e4160492346772ded9b24f765a",
+  "documentationCommit": "e72527180a3ccde6378944b021b9440572ab17e4",
+  "exportedAt": "2026-08-14",
+  "maintainer": "showjiangnan"
+}

@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/产品/假设与约束.md
+假设与约束.md: d204a5d109a7590ebc851aa1e6cd1a60a30565ab
+假设与约束.zh.md: da213735cada2d14822fc31791a9b4c92d4eb2e0

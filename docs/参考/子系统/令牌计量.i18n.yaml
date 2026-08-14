@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/维护/国际化/索引.md).
+# The hashes identify the last contents confirmed to say the same thing.
+# After editing either side, update its counterpart and run:
+#   node scripts/校验文档.mjs --write-pair docs/参考/子系统/令牌计量.md
+令牌计量.md: 4c7cfcfb2bbc47264720c503c18a3597d2d662d8
+令牌计量.zh.md: e2be4fbb2180eee7be78c3f41d0653d691b96b39
